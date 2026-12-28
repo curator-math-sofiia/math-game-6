@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Коробка НМТ-побажань на 2027</title>
+<meta name="claude:search" content="Новорічний інтерактив для тих, хто готується до НМТ: святкова коробка, з якої дістають листочки з побажаннями на 2027 рік. Щоб відкрити коробку, треба розв’язати невеликий приклад з математики: логарифм, синус, похідну тощо. Після помилки з’являється підказка. Побажання жартівливі, з математики та про НМТ загалом. Витягнуті листочки збираються внизу сторінки. Синій фон, сніг, біла коробка зі стрічкою. Схоже на печиво з передбаченнями.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:#0c01ff;--deep:#0700a8;--linen:light-dark(#f3f5ff,#e6eaff);--ink:#0b0f2e;--soft:#4a5080;--ice:#9fe1ff;--gold:#f3c14b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--blue);color:#fff;font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Unbounded,Rubik,sans-serif;line-height:1.1;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--ice);outline-offset:3px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+.emb{height:18px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='18'%3E%3Cpath d='M0 9 9 0l9 9-9 9z' fill='%2300b7ff'/%3E%3Cpath d='M18 9l9-9 9 9-9 9z' fill='%230700a8'/%3E%3Cpath d='M9 6l3 3-3 3-3-3z' fill='%23fff'/%3E%3C/svg%3E") repeat-x}
+.btn{background:#fff;color:var(--blue);border:2px solid #fff;border-radius:999px;padding:10px 22px;min-height:46px;font-weight:700}
+.row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#snow i{position:absolute;top:-10px;border-radius:50%;background:#fff;opacity:.7;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,110vh)}}
+header{position:relative;padding:24px 0 30px;text-align:center}
+.logo{display:inline-flex;background:#fff;border-radius:999px;padding:10px 20px;margin-bottom:16px;box-shadow:0 6px 18px #0003}
+.logo svg{height:28px;width:auto;display:block}
+h1{font-size:clamp(27px,5.6vw,48px);font-weight:800}
+header p{max-width:560px;margin:12px auto 16px;color:#dfe3ff}
+#box{display:block;width:min(400px,92vw);margin:0 auto;padding:0;background:none;border:0;border-radius:24px}
+#box svg{display:block;width:100%;height:auto;overflow:visible}
+#lid{transform-origin:210px 190px;transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
+#slips{transition:transform .4s .1s;transform:translateY(55px)}
+#box:hover #lid{transform:translateY(-12px) rotate(-3deg)}
+#box.open #lid{transform:translate(-26px,-92px) rotate(-16deg)}
+#box.open #slips{transform:none}
+#box.shake #whole{animation:shake .45s}
+@keyframes shake{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-5px)}}
+#fly{opacity:0}
+#box.open #fly{animation:fly .75s .3s ease-in both}
+@keyframes fly{0%{opacity:1;transform:translateY(60px)}80%{opacity:1}100%{opacity:0;transform:translateY(-190px) rotate(9deg) scale(1.25)}}
+#draw{margin-top:18px}
+</style>
+<div id="snow"></div>
+<header>
+  <div class="wrap">
+    <div class="logo"><svg role="img" aria-label="ZNOHUB" width="139" height="30" viewBox="0 0 139 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_316_16148)">
+<mask id="mask0_316_16148" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="139" height="30">
+<path d="M139 0H0V30H139V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_316_16148)">
+<path d="M17.53 29.5582H0L8.85331 13.7598H0V8.36816H17.53L8.67664 24.1665H17.53V29.5582Z" fill="#0B1020"/>
+<path d="M25.8728 29.558H20.5137V8.32837H21.8093L23.5759 10.3899C24.4397 9.597 25.4149 8.98911 26.5009 8.56623C27.6003 8.13015 28.7454 7.91211 29.9364 7.91211C31.2188 7.91211 32.4294 8.1632 33.5679 8.66535C34.7066 9.1543 35.7011 9.83486 36.5518 10.707C37.4024 11.566 38.0697 12.5769 38.5541 13.7399C39.0514 14.8895 39.3 16.1185 39.3 17.4268V29.558H33.9409V17.4268C33.9409 16.8718 33.8363 16.3498 33.6268 15.8609C33.4175 15.3586 33.1295 14.9226 32.7631 14.5525C32.3967 14.1825 31.9713 13.8918 31.487 13.6804C31.0029 13.4689 30.486 13.3633 29.9364 13.3633C29.3735 13.3633 28.8435 13.4689 28.3461 13.6804C27.849 13.8918 27.4171 14.1825 27.0506 14.5525C26.6841 14.9226 26.3963 15.3586 26.1868 15.8609C25.9775 16.3498 25.8728 16.8718 25.8728 17.4268V29.558Z" fill="#0B1020"/>
+<path d="M69.0016 29.5141H63.6455V0H69.0016V9.32546C69.6427 8.83914 70.3031 8.49741 70.9833 8.30026C71.6634 8.08995 72.3567 7.9848 73.0629 7.9848C74.3579 7.9848 75.5743 8.23454 76.7123 8.73399C77.8503 9.22031 78.8377 9.89721 79.675 10.7647C80.5251 11.619 81.1921 12.6245 81.6762 13.7811C82.1732 14.9246 82.4218 16.1471 82.4218 17.4483V29.5141H77.0262V17.4483H77.0655C77.0655 16.8963 76.9608 16.3771 76.7515 15.8907C76.5423 15.3912 76.2546 14.9576 75.8883 14.5895C75.522 14.2215 75.097 13.9324 74.613 13.722C74.129 13.5118 73.6123 13.4066 73.0629 13.4066C72.5006 13.4066 71.9709 13.5118 71.4738 13.722C70.9767 13.9324 70.5452 14.2215 70.1789 14.5895C69.8126 14.9576 69.5248 15.3912 69.3156 15.8907C69.1063 16.3771 69.0016 16.8963 69.0016 17.4483V29.5141Z" fill="#0B1020"/>
+<path d="M101.531 27.0495C101.099 27.4437 100.635 27.8182 100.138 28.1731C99.6539 28.515 99.1438 28.8172 98.6076 29.0801C98.0712 29.3299 97.5152 29.527 96.9398 29.6716C96.3774 29.8292 95.8018 29.9081 95.2133 29.9081C93.9184 29.9081 92.7019 29.6781 91.564 29.2181C90.426 28.758 89.4253 28.1074 88.5621 27.2662C87.7118 26.4119 87.0383 25.3801 86.5412 24.171C86.0574 22.9485 85.8154 21.5816 85.8154 20.07V8.39844H91.152V20.07C91.152 20.7799 91.2565 21.4172 91.4658 21.9825C91.6882 22.5345 91.9825 23.0011 92.3488 23.3824C92.7151 23.7634 93.1401 24.0526 93.6241 24.2497C94.121 24.447 94.6508 24.5455 95.2133 24.5455C95.7626 24.5455 96.2792 24.4206 96.7632 24.171C97.2603 23.9081 97.6919 23.5664 98.0582 23.1456C98.4244 22.7251 98.7123 22.252 98.9214 21.7261C99.1308 21.1872 99.2354 20.6352 99.2354 20.07V8.39844H104.592V29.5137H103.297L101.531 27.0495Z" fill="#0B1020"/>
+<path d="M129.724 18.7692C129.724 20.4254 129.444 21.9369 128.882 23.3039C128.318 24.6708 127.553 25.8471 126.585 26.8329C125.618 27.8055 124.48 28.5612 123.172 29.1001C121.877 29.639 120.484 29.9085 118.993 29.9085C117.515 29.9085 116.122 29.6325 114.814 29.0805C113.519 28.5285 112.381 27.7595 111.4 26.7736C110.432 25.788 109.667 24.6181 109.104 23.2644C108.542 21.8975 108.261 20.399 108.261 18.7692V0H113.637V9.85779C113.924 9.48975 114.271 9.16116 114.676 8.872C115.095 8.58285 115.54 8.34625 116.011 8.16225C116.495 7.97822 116.992 7.84022 117.502 7.74821C118.012 7.64306 118.509 7.59049 118.993 7.59049C120.484 7.59049 121.877 7.87309 123.172 8.43826C124.48 8.9903 125.618 9.76578 126.585 10.7647C127.553 11.7636 128.318 12.9465 128.882 14.3135C129.444 15.6672 129.724 17.1526 129.724 18.7692ZM124.329 18.7692C124.329 17.9544 124.186 17.1985 123.898 16.502C123.623 15.7921 123.244 15.181 122.76 14.6684C122.276 14.1559 121.707 13.7549 121.053 13.4658C120.412 13.1766 119.725 13.032 118.993 13.032C118.26 13.032 117.567 13.1962 116.913 13.5249C116.272 13.8404 115.71 14.2675 115.226 14.8064C114.742 15.3321 114.363 15.9433 114.088 16.64C113.813 17.3234 113.676 18.0332 113.676 18.7692C113.676 19.5841 113.813 20.3399 114.088 21.0365C114.363 21.7331 114.742 22.3378 115.226 22.8504C115.71 23.3629 116.272 23.7705 116.913 24.0727C117.567 24.3617 118.26 24.5065 118.993 24.5065C119.725 24.5065 120.412 24.3617 121.053 24.0727C121.707 23.7705 122.276 23.3629 122.76 22.8504C123.244 22.3378 123.623 21.7331 123.898 21.0365C124.186 20.3399 124.329 19.5841 124.329 18.7692Z" fill="#0B1020"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M51.5303 28.9775C57.1967 28.9775 61.7902 24.3661 61.7902 18.6782C61.7902 12.9902 57.1967 8.37891 51.5303 8.37891C45.8639 8.37891 41.2705 12.9902 41.2705 18.6782C41.2705 24.3661 45.8639 28.9775 51.5303 28.9775ZM51.1415 13.1005C50.5364 12.5738 49.6208 12.6395 49.0966 13.247C48.5721 13.8543 48.6375 14.7735 49.2426 15.3001L52.9433 18.5195L49.1928 22.1017C48.6127 22.6558 48.5899 23.5771 49.1418 24.1592C49.6938 24.7417 50.6114 24.7645 51.1915 24.2103L55.9205 19.6932C56.6356 19.01 56.609 17.8568 55.8628 17.2075L51.1415 13.1005Z" fill="#0C01FF"/>
+<path d="M139 25.8345C139 27.8912 137.364 29.5585 135.348 29.5585C133.331 29.5585 131.695 27.8912 131.695 25.8345C131.695 23.7777 133.331 22.1104 135.348 22.1104C137.364 22.1104 139 23.7777 139 25.8345Z" fill="#0B1020"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_316_16148">
+<rect width="139" height="30" fill="white"/>
+</clipPath>
+</defs>
+</svg></div>
+    <h1>Коробка НМТ-побажань<br>на 2027 рік</h1>
+    <p>Діставай листочок і дізнавайся, що тобі бажає новий рік. Розв’яжи невеликий приклад, і коробка відкриється.</p>
+    <button id="box" aria-label="Дістати листочок з коробки">
+      <svg viewBox="0 0 420 392" aria-hidden="true">
+        <g id="whole">
+          <ellipse cx="210" cy="378" rx="172" ry="12" fill="#0700a8"/>
+          <path d="M66 198H354V250H66Z" fill="#05007a"/>
+          <g id="slips" stroke="#b9c4ff" stroke-width="2">
+            <path d="M88 158l58-10 14 90-58 10z" fill="#fff"/>
+            <path d="M150 140h60v100h-60z" fill="#dff5ff"/>
+            <path d="M222 146l58 8-12 92-58-8z" fill="#fff"/>
+            <path d="M284 142l52 16-26 90-52-16z" fill="#ffe9b0"/>
+          </g>
+          <g id="fly"><rect x="172" y="140" width="76" height="100" rx="4" fill="#fff"/><path d="M184 162h52M184 178h52M184 194h34" stroke="#0c01ff" stroke-width="5" stroke-linecap="round"/></g>
+          <path d="M60 206H360V366a12 12 0 0 1-12 12H72a12 12 0 0 1-12-12Z" fill="#fff"/>
+          <path d="M60 206H360V226H60Z" fill="#d6dcff"/>
+          <rect x="188" y="206" width="44" height="172" fill="#9fe1ff"/>
+          <g fill="#0c01ff" font-family="Unbounded,sans-serif" font-weight="600" text-anchor="middle">
+            <text x="105" y="278" font-size="34" transform="rotate(-10 105 270)">√x</text>
+            <text x="154" y="345" font-size="38" transform="rotate(8 154 335)">π</text>
+            <text x="94" y="348" font-size="26">%</text>
+            <text x="318" y="282" font-size="42" transform="rotate(10 318 270)">∫</text>
+            <text x="268" y="292" font-size="28" transform="rotate(-8 268 280)">x²</text>
+            <text x="296" y="352" font-size="25" transform="rotate(-5 296 345)">200</text>
+          </g>
+          <g id="lid">
+            <rect x="46" y="164" width="328" height="52" rx="10" fill="#fff"/>
+            <rect x="46" y="204" width="328" height="12" rx="6" fill="#c3ccff"/>
+            <rect x="188" y="164" width="44" height="52" fill="#9fe1ff"/>
+            <path d="M210 162C176 96 112 104 122 138c7 24 54 26 88 24Z" fill="#9fe1ff"/>
+            <path d="M210 162C244 96 308 104 298 138c-7 24-54 26-88 24Z" fill="#9fe1ff"/>
+            <path d="M210 160C186 122 146 116 146 134c0 16 34 24 64 26ZM210 160C234 122 274 116 274 134c0 16-34 24-64 26Z" fill="#00b7ff"/>
+            <rect x="192" y="140" width="36" height="30" rx="10" fill="#fff" stroke="#00b7ff" stroke-width="4"/>
+          </g>
+        </g>
+      </svg>
+    </button>
+    <button class="btn" id="draw">Дістати листочок</button>
+  </div>
+</header>
+
+<style>
+.mine{position:relative;background:var(--linen);color:var(--ink);padding-bottom:40px}
+.mine h2{font-size:clamp(22px,4vw,32px);margin:28px 0 6px}
+.mine p{margin:0 0 18px;color:var(--soft)}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.slip{text-align:left;background:#fff;color:var(--ink);border:2px solid #d6dcff;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.slip:hover{border-color:var(--blue)}
+.slip b{font:600 18px/1.25 Unbounded,sans-serif;color:var(--blue);overflow-wrap:anywhere}
+.slip span{font-size:15px;line-height:1.45}
+#reset{background:transparent;color:var(--blue);border-color:var(--blue);margin-top:22px}
+</style>
+<section class="mine">
+  <div class="emb"></div>
+  <div class="wrap">
+    <h2>Твої листочки</h2>
+    <p id="hint"></p>
+    <div id="list"></div>
+    <button class="btn" id="reset" hidden>Прибрати листочки</button>
+  </div>
+</section>
+<div class="emb" style="position:relative"></div>
+
+<style>
+dialog{border:0;padding:0;width:min(520px,calc(100% - 28px));max-height:calc(100% - 28px);background:none;color:var(--ink);perspective:900px}
+dialog::backdrop{background:#05003acc}
+.note{background:linear-gradient(#fff 0 33%,#f0f3ff 33% 66%,#fff 66%);border-radius:6px;padding:26px 24px 24px;text-align:center;animation:unfold .6s cubic-bezier(.2,1.2,.4,1)}
+@keyframes unfold{from{transform:rotateX(-70deg) scale(.7,.25);opacity:.3}}
+#kind{font-size:14px;color:var(--soft)}
+#sign{font:800 clamp(25px,7vw,40px)/1.2 Unbounded,sans-serif;color:var(--blue);margin:16px 0;overflow-wrap:anywhere}
+#wish{font-size:19px;line-height:1.5;margin:0 0 24px}
+.note .btn{border-color:var(--blue)}
+#next{background:var(--blue);color:#fff}
+#shut{margin-top:8px;background:none;border:0;color:var(--soft);min-height:44px;padding:8px 16px;text-decoration:underline}
+</style>
+<style>
+#task .note{background:#fff}
+#q{font:800 clamp(24px,7vw,36px)/1.3 Unbounded,sans-serif;color:var(--blue);margin:14px 0 20px}
+#opts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.opt{background:#fff;color:var(--ink);border:2px solid #c3ccff;border-radius:14px;min-height:58px;font-size:21px;font-weight:700}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.opt:disabled{color:#8a8fae;background:#eef0fa;text-decoration:line-through;cursor:default}
+.opt.good{background:var(--blue);border-color:var(--blue);color:#fff;text-decoration:none}
+#msg{min-height:26px;margin:14px 0 0;color:var(--soft)}
+#later{background:none;border:0;color:var(--soft);min-height:44px;padding:8px 16px;text-decoration:underline}
+</style>
+<dialog id="task" aria-labelledby="tt" aria-describedby="q">
+  <div class="note">
+    <div id="tt">Розв’яжи, щоб відкрити коробку</div>
+    <div id="q"></div>
+    <div id="opts"></div>
+    <p id="msg" aria-live="polite"></p>
+    <button id="later">Закрити</button>
+  </div>
+</dialog>
+<dialog id="dlg" aria-labelledby="sign" aria-describedby="wish">
+  <div class="note" id="note">
+    <div id="kind"></div>
+    <div id="sign"></div>
+    <p id="wish"></p>
+    <div class="row"><button class="btn" id="next">Дістати ще</button><button class="btn" id="copy">Скопіювати</button></div>
+    <button id="shut">Закрити</button>
+  </div>
+</dialog>
+
+<script>
+{
+// k: m = математика, n = про весь НМТ. Нові побажання додавай лише в кінець: збережені листочки пам'ятають номер.
+const W=[
+['m','2027 — просте','Число 2027 ділиться лише на 1 і на себе. Нехай і рік буде таким самим простим, а НМТ ще простішим.'],
+['m','D > 0','Нехай дискримінант завжди буде додатним, а корені виходять гарними цілими числами.'],
+['m','f′(x) > 0','Нехай функція твоїх знань зростає на всьому проміжку від січня до НМТ.'],
+['m','x = 200','Нехай рівняння «мій бал = x» має єдиний корінь, і цей корінь дорівнює 200.'],
+['m','sin²α + cos²α = 1','Нехай у новому році поруч будуть люди, надійні, як основна тригонометрична тотожність: за будь-якого кута.'],
+['m','3, 4, 5','Нехай кожен трикутник на НМТ виявиться прямокутним, а його сторони ти впізнаєш з першого погляду.'],
+['m','log₂ 8 = 3','Нехай логарифми рахуються усно, а формула переходу до іншої основи згадується сама.'],
+['m','P = 1','Нехай твій вступ до омріяного університету буде вірогідною подією.'],
+['m','ОДЗ','Нехай ти завжди згадуєш про ОДЗ вчасно, а сторонні корені йдуть геть ще до запису відповіді.'],
+['m','∫ зусиль dt','Нехай маленькі щоденні зусилля складуться в інтеграл, а площа під графіком успіху вийде величезною.'],
+['m','|−5| = 5','Нехай усі невдачі 2027 року потраплять під модуль і вийдуть звідти з плюсом.'],
+['m','d > 0','Нехай бали за пробні тести утворюють арифметичну прогресію з гарною додатною різницею.'],
+['m','q > 1','Нехай твоя впевненість множиться в геометричній прогресії, а хвилювання спадає так само швидко.'],
+['m','a < 0','Нехай гілки параболи дивляться вниз, бо тоді її вершина є найвищою точкою. Саме там тобі й бути влітку 2027-го.'],
+['m','V = πr²h','Нехай стереометрія малюється з першого разу, а потрібний переріз ти бачиш навіть без рисунка.'],
+['m','+ C','Нехай удача додається до тебе, як стала до первісної: завжди і без винятків.'],
+['m','(a + b)²','Нехай подвоєний добуток 2ab ніколи не губиться дорогою до відповіді.'],
+['m','−(−1) = 1','Нехай жоден мінус не загубиться перед дужками, а два мінуси в житті завжди дають плюс.'],
+['m','2027!','Нехай способів скласти НМТ на високий бал буде 2027 факторіал. Тобі вистачить одного.'],
+['m','a · b = 0','Нехай ти і тривога будете перпендикулярними векторами: щоб вона ніяк на тебе не проєктувалася.'],
+['n','200','Нехай це число трапиться тобі влітку 2027-го в особистому кабінеті. Бажано кілька разів.'],
+['n','одина́дцять','Нехай усі наголоси на НМТ будуть саме ті, які ти знаєш, а кома стоятиме там, де підказує правило.'],
+['n','1648, 1918, 1991','Нехай дати з історії самі шикуються в правильному порядку, а портрети діячів підписують себе у твоїй пам’яті.'],
+['n','00:15:00','Нехай наприкінці тесту в тебе лишиться чверть години, щоб спокійно все перевірити.'],
+['n','8 годин сну','Нехай ніч перед НМТ буде спокійною, а будильник ти випередиш на п’ять хвилин.'],
+['n','Тиша','Нехай день твого НМТ мине без жодної повітряної тривоги, а рік принесе мирне небо.'],
+['n','Пріоритет № 1','Нехай спрацює саме перший рядок у твоєму списку заяв, і до другого черга не дійде.'],
+['n','«Завтра почну»','Нехай ця фраза залишиться у 2026-му. А у 2027-му буде «сьогодні пів годинки, і вільний вечір».'],
+['n','А Б В Г Д','Нехай правильна літера впадає в око одразу, а сумніви між двома варіантами закінчуються на твою користь.'],
+['n','Пробний ≠ вирок','Нехай кожен невдалий пробний покаже, що підтягнути, а на справжньому НМТ ці теми стануть найлегшими.'],
+['n','Вільний предмет','Нехай предмет, який тобі випало обрати четвертим, стане найкращим рішенням року.'],
+['n','Перерва','Нехай у підготовці буде час на друзів, прогулянки й серіали. Відпочинок теж працює на твій бал.']
+];
+const KIND={m:'Побажання з математики',n:'Побажання про НМТ'};
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)');
+let S={got:[]},cur=-1,busy=false;
+
+// Спершу нові листочки, а коли всі вже були, будь-які, крім щойно показаного.
+function pick(){
+  const all=W.map((_,i)=>i),fresh=all.filter(i=>!S.got.includes(i)),a=fresh.length?fresh:all.filter(i=>i!==cur);
+  return a[Math.floor(Math.random()*a.length)];
+}
+
+function render(){
+  $('hint').textContent=S.got.length?'Натисни на листочок, щоб розгорнути його ще раз.':'Тут збиратимуться побажання, які ти дістанеш.';
+  $('list').innerHTML=S.got.slice().reverse().map(i=>`<button class="slip" data-i="${i}"><b>${W[i][1]}</b><span>${W[i][2]}</span></button>`).join('');
+  $('reset').hidden=!S.got.length;
+}
+function save(){try{localStorage.setItem('nmtbox27',JSON.stringify(S))}catch(_){}}
+function show(i){
+  cur=i;const [k,s,t]=W[i];
+  $('kind').textContent=KIND[k];$('sign').textContent=s;$('wish').textContent=t;$('copy').textContent='Скопіювати';
+  if(!$('dlg').open)$('dlg').showModal();
+}
+// Приклади, які рахуються усно: [умова, відповідь, підказка, (необов'язково) неправильні варіанти].
+const R=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),one=a=>a[R(0,a.length-1)];
+const mix=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=R(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const sub=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]),neg=n=>String(n).replace('-','−');
+const POW=[[2,3],[2,4],[2,5],[2,6],[3,2],[3,3],[3,4],[4,2],[4,3],[5,2],[5,3],[6,2],[7,2]];
+const Q=[
+()=>{const [a,k]=one(POW);return[`log${sub(a)} ${a**k} = ?`,k,`До якого степеня піднести ${a}, щоб отримати ${a**k}?`]},
+()=>{const [a,k]=one(POW.slice(0,11));return[`log${sub(a)} (1/${a**k}) = ?`,-k,`1/${a**k} – це ${a} у від’ємному степені.`,[k,-k-1,1-k]]},
+()=>{const [q,v]=one([['log₆ 4 + log₆ 9',2],['log₆ 2 + log₆ 3',1],['log₁₂ 3 + log₁₂ 4',1],['lg 4 + lg 25',2],['lg 20 + lg 5',2],['log₂ 48 − log₂ 3',4],['log₂ 40 − log₂ 5',3],['log₃ 54 − log₃ 2',3],['log₅ 50 − log₅ 2',2]]);return[q+' = ?',v,'Сума логарифмів – це логарифм добутку, а різниця – логарифм частки.']},
+()=>{const [q,v]=one([['sin 30°','½'],['cos 60°','½'],['sin 60°','√3/2'],['cos 30°','√3/2'],['sin 45°','√2/2'],['tg 45°','1'],['sin 90°','1'],['cos 0°','1'],['cos 90°','0'],['cos 180°','−1']]);return[q+' = ?',v,'Згадай таблицю значень або одиничне коло.',mix(['0','½','1','−1','√3/2','√2/2'].filter(x=>x!==v)).slice(0,3)]},
+()=>{const [a,k]=one(POW);return[`${a}ˣ = ${a**k}, x = ?`,k,`Запиши ${a**k} як степінь числа ${a}.`]},
+()=>{const a=R(2,6),x=R(2,9),b=R(3,15);return[`${a}x − ${b} = ${a*x-b}, x = ?`.replace('= -','= −'),x,`Перенеси ${b} праворуч і поділи на ${a}.`]},
+()=>{const a=R(2,9);return[`f(x) = x², f′(${a}) = ?`,2*a,'(x²)′ = 2x',[a*a===2*a?a*a+1:a*a,a,2*a+2]]},
+()=>{const a=R(2,9),d=R(2,6);return[`a₁ = ${a}, d = ${d}, a₅ = ?`,a+4*d,'В арифметичній прогресії a₅ = a₁ + 4d.',[a+5*d,a+3*d,a+4*d+1]]},
+()=>{const p=one([15,20,25,30,40]),n=R(2,9)*20;return[`${p} % від ${n} = ?`,p*n/100,`Знайди 10 % (це ${n/10}) і відштовхнися від цього.`]},
+()=>{const a=one([2,3]),n=R(5,9),k=R(2,a===2?4:3),u=x=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[x];return[`${a}${u(n)} : ${a}${u(n-k)} = ?`,a**k,'Під час ділення степенів з однаковою основою показники віднімаються.']},
+()=>{const [a,b]=one([[2,18],[3,27],[5,20],[2,50],[2,32],[3,12],[2,8]]);return[`√${a} · √${b} = ?`,Math.sqrt(a*b),'Добуток коренів дорівнює кореню з добутку.']},
+()=>{const a=R(2,6),b=a+R(1,4);return[`x² − ${a+b}x + ${a*b} = 0, x₁ + x₂ = ?`,a+b,'За теоремою Вієта сума коренів – це другий коефіцієнт із протилежним знаком.',[-a-b,a*b===a+b?a*b+1:a*b,b-a]]}
+];
+let right='',tip='',last=-1;
+function ask(){
+  if(busy)return;
+  let k;do k=R(0,Q.length-1);while(k===last);last=k;
+  const [q,v,h,bad]=Q[k]();right=neg(v);tip=h;
+  const o=new Set([right,...(bad||[]).map(neg)]);
+  while(o.size<4){const w=v+R(1,v>30?10:4)*(Math.random()<.5?-1:1);if(w>0||v<=0)o.add(neg(w))}
+  $('q').textContent=q;$('msg').textContent='';
+  $('opts').innerHTML=mix(o).map(n=>`<button class="opt" data-v="${n}">${n}</button>`).join('');
+  $('task').showModal();
+}
+$('opts').addEventListener('click',e=>{
+  const b=e.target.closest('.opt');if(!b||b.disabled||$('opts').querySelector('.good'))return;
+  if(b.dataset.v!==right){b.disabled=true;$('msg').textContent='Підказка: '+tip;return}
+  b.classList.add('good');$('msg').textContent='Правильно! Коробка відкривається…';
+  setTimeout(()=>{if($('task').open){$('task').close();draw()}},650);
+});
+$('later').addEventListener('click',()=>$('task').close());
+$('task').addEventListener('click',e=>{if(e.target===$('task'))$('task').close()});
+
+function draw(){
+  if(busy)return;
+  const i=pick();
+  const done=()=>{S.got=S.got.filter(j=>j!==i).concat(i);save();render();show(i);$('box').className='';busy=false};
+  if(calm.matches)return done();
+  busy=true;const b=$('box');
+  b.scrollIntoView({block:'nearest',behavior:'smooth'});
+  b.className='shake';
+  setTimeout(()=>b.className='open',430);
+  setTimeout(done,1480);
+}
+$('box').addEventListener('click',ask);
+$('draw').addEventListener('click',ask);
+$('next').addEventListener('click',()=>{$('dlg').close();ask()});
+$('shut').addEventListener('click',()=>$('dlg').close());
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('list').addEventListener('click',e=>{const c=e.target.closest('.slip');if(c)show(+c.dataset.i)});
+$('reset').addEventListener('click',()=>{if(busy)return;S.got=[];save();render();scrollTo({top:0,behavior:'smooth'})});
+$('copy').addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(`Моє НМТ-побажання на 2027 рік: ${W[cur][1]}. ${W[cur][2]}`);$('copy').textContent='Скопійовано!'}
+  catch(_){$('copy').textContent='Не вдалося скопіювати'}
+});
+
+function start(d){
+  let v=d&&d.S;
+  if(!v)try{v=JSON.parse(localStorage.getItem('nmtbox27'))}catch(_){}
+  if(v&&Array.isArray(v.got))S={got:v.got.filter(i=>W[i])};
+  render();
+}
+window.claude?.hot?.snapshot?.(()=>({S}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+
+$('snow').innerHTML=Array.from({length:40},()=>{const s=2+Math.random()*5;return `<i style="left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${8+Math.random()*10}s;animation-delay:-${Math.random()*18}s"></i>`}).join('');
+}
+</script>
+</body>
+</html>
